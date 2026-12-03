@@ -1006,3 +1006,8 @@ https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/gi
 https://www.ermao.net/sub/v2ray/ermao.net
 https://sub.darkpx.workers.dev/all
 https://www.v2nodes.com/subscriptions/country/all/?key=46091C6C1C80EBC
+https://lantern.darkpx.workers.dev/sub
+https://18.221.183.79:2096/hrrglrzl4vf706vy/lcw31cjkmofb90b7
+https://sub.pqtx.ir:2083/gpnsub/free-subscribation
+https://veneno.veneno.cyou/cars/zb022q9umyu7lb05
+https://great-mihomo-converter.leo-dream.workers.dev/mix-free-sub
