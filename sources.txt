@@ -80,6 +80,10 @@ https://raw.githubusercontent.com/vit352018/Claude-VPN-Parcer/main/output/MIXED.
 https://raw.githubusercontent.com/wlunlocker/vpn-configs/main/blacklist_vpn2.txt
 https://raw.githubusercontent.com/wuzhuohua168/free-grab-node/main/docs/rocket.txt
 https://raw.githubusercontent.com/Airuop/archive/refs/heads/master/update/hysteria2.txt
+https://raw.githubusercontent.com/10ium/V2ray-Config/main/Splitted-By-Protocol/hysteria2.txt
+https://raw.githubusercontent.com/10ium/VpnClashFaCollector/main/sub/all/hysteria2.txt
+https://raw.githubusercontent.com/10ium/telegram-configs-collector/main/protocols/hysteria
+
 ##
 https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt
 https://raw.githubusercontent.com/ByeWhiteLists/ByeWhiteLists2/refs/heads/main/ByeWhiteLists2.txt
